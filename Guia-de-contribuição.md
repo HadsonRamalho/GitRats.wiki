@@ -94,7 +94,7 @@ Tipos comuns:
 
 ## Guia do Projeto
 
-1. **Faça um fork** do repositório.  
+1. Caso seja um colaborador externo, **faça um fork** do repositório.   
 2. **Crie uma branch** a partir da `main` seguindo o padrão.  
 3. **Implemente suas alterações** respeitando o padrão de código.  
 4. **Execute o Biome** para checar e formatar o código.  
