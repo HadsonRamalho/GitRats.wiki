@@ -31,14 +31,14 @@ O projeto utiliza o **[Biome](https://biomejs.dev/)** como linter e formatter pa
 Antes de enviar qualquer contribuição, execute os comandos abaixo:
 
 ```bash
-npm biome check .
-npm biome format .
+bun biome check .
+bun biome format .
 ```
 
 Caso queira verificar e corrigir diretamente utilize:
 
 ```bash
-npm run lint
+bun lint
 ```
 
 ## Branches e Commits
